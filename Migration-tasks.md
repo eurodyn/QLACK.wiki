@@ -6,3 +6,4 @@
 6. Migrate custom resultsets paging support to Spring's Pageable.
 7. Migrate custom mappers to Mapstruct.
 8. Migrate tests.
+9. Enable OptimisticLockException (Add version column in DTO's)
